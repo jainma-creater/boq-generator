@@ -1,0 +1,23 @@
+{
+  "name": "boq-generator",
+  "version": "1.0.0",
+  "description": "Bill of Quantities Generator - Full Stack Web Application",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "keywords": [
+    "boq",
+    "bill-of-quantities",
+    "construction",
+    "estimation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5"
+  }
+}
